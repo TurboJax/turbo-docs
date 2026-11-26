@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> ## turbo-docs has moved to [Codeberg](https://codeberg.org/TurboJax/turbo-docs)
+
 # turbo-docs
 
 This is a Next.js application made with [Fumadocs](https://github.com/fuma-nama/fumadocs).
